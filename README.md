@@ -191,9 +191,7 @@ mail-tool/
 
 如果这个项目对你有帮助，欢迎请作者喝杯咖啡。
 
-- 联系方式（Telegram）：`https://t.me/yam_zhi`
-- 支持方式：USDT（TRC20网络）
-- 收款地址：`TNNpwNCYiYp8ZfpE28C8TJ3gY6ZXVA1Fnf`
+- 支持方式：USDT（TRC20网络）`TNNpwNCYiYp8ZfpE28C8TJ3gY6ZXVA1Fnf`
 
 
 
